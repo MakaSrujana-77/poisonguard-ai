@@ -1,0 +1,7 @@
+age,income,city,label
+25,40000,Hyderabad,0
+30,,Chennai,1
+25,40000,Hyderabad,0
+41,85000,Mumbai,1
+30,52000,,0
+25,40000,Hyderabad,0
